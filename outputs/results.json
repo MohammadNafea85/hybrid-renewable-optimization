@@ -1,0 +1,105 @@
+{
+  "baseline": {
+    "solar_mw": 10,
+    "wind_mw": 10,
+    "battery_mwh": 20,
+    "coverage": 0.43596230186973856,
+    "capex_total_usd": 24800000.0,
+    "opex_year1_usd": 603149.6504438218,
+    "lcoe_solar_usd_mwh": 45.73089004542918,
+    "lcoe_wind_usd_mwh": 55.40423628863382,
+    "blended_lcoe_usd_mwh": 72.65285603463425,
+    "served_lcoe_usd_mwh": 72.65285603463425,
+    "lcos_usd_mwh": 128.3556449306156,
+    "npv_usd": -1392079.9312642808,
+    "irr_pct": 7.354747706301065,
+    "irr_pretax_pct": 8.898295045637987,
+    "payback_yr": 13.0,
+    "total_tax_usd": 9196870.359453399
+  },
+  "sweep": [
+    {
+      "solar_mw": 25.15,
+      "wind_mw": 12.02,
+      "battery_mwh": 0.0,
+      "coverage_ratio": 0.6000003692009187,
+      "blended_lcoe_usd_mwh": 52.85080473373404,
+      "served_lcoe_usd_mwh": 55.68106222921932,
+      "npv_usd": 6986719.225966535,
+      "irr_pct": 10.325036097440655,
+      "irr_pretax_pct": 12.380961977423112,
+      "payback_yr": 10.0,
+      "capex_total_usd": 32404671.547748186,
+      "variables_on_upper_bound": [],
+      "target": 0.6
+    },
+    {
+      "solar_mw": 28.62,
+      "wind_mw": 15.87,
+      "battery_mwh": 9.27,
+      "coverage_ratio": 0.7000011447532731,
+      "blended_lcoe_usd_mwh": 57.5310039798564,
+      "served_lcoe_usd_mwh": 62.24658534479218,
+      "npv_usd": 3745812.2970574163,
+      "irr_pct": 8.985242864735541,
+      "irr_pretax_pct": 10.794524104354222,
+      "payback_yr": 11.0,
+      "capex_total_usd": 42124762.18986978,
+      "variables_on_upper_bound": [],
+      "target": 0.7
+    },
+    {
+      "solar_mw": 25.44,
+      "wind_mw": 23.32,
+      "battery_mwh": 17.29,
+      "coverage_ratio": 0.8000006290546658,
+      "blended_lcoe_usd_mwh": 61.809583085351974,
+      "served_lcoe_usd_mwh": 67.96178167204458,
+      "npv_usd": 77549.88887748076,
+      "irr_pct": 8.017153702267395,
+      "irr_pretax_pct": 9.645694665385601,
+      "payback_yr": 11.0,
+      "capex_total_usd": 51120621.06219253,
+      "variables_on_upper_bound": [],
+      "target": 0.8
+    },
+    {
+      "solar_mw": 31.97,
+      "wind_mw": 30.52,
+      "battery_mwh": 30.5,
+      "coverage_ratio": 0.9000041263297983,
+      "blended_lcoe_usd_mwh": 64.42475211727758,
+      "served_lcoe_usd_mwh": 75.60624154973362,
+      "npv_usd": -6996004.226428994,
+      "irr_pct": 6.807275216225217,
+      "irr_pretax_pct": 8.208555752233488,
+      "payback_yr": 13.0,
+      "capex_total_usd": 68159234.27517326,
+      "variables_on_upper_bound": [],
+      "target": 0.9
+    }
+  ],
+  "sensitivity_base_npv_musd": 0.07723740613720462,
+  "sensitivity": {
+    "Energy value $55 / $75": [
+      -7.902329284514209,
+      8.056804096788621
+    ],
+    "CAPEX +20% / -20%": [
+      -8.696272416543314,
+      8.85074722881772
+    ],
+    "Discount rate 10% / 6%": [
+      -7.830505518570242,
+      10.578440708385248
+    ],
+    "Export price $20 / $50": [
+      -3.5330987230691266,
+      3.687573535343525
+    ],
+    "Tax rate 30% / 0%": [
+      -2.492567767831024,
+      7.786652928041844
+    ]
+  }
+}
